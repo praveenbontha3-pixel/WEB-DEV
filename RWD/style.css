@@ -1,0 +1,38 @@
+.container {
+    color: blue;
+}
+
+.container {
+    border: 3px solid red;
+    display: grid;
+
+    /* display: flex;
+    flex-wrap: wrap; */
+
+}
+
+.container .box {
+    border: 2px solid blue;
+    min-height: 100px;
+    
+}
+
+/* @media (max-width: 830px) {
+    .container {
+        flex-direction: column;
+    }
+} */
+
+@media (max-width: 830px) {
+    .container {
+        grid-template-columns: repeat(3, 1fr) ;
+
+    }
+    
+}
+
+@media (max-width: 579px) {
+    .container {
+        grid-template-columns: 1fr 1fr;
+    }
+}

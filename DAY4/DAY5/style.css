@@ -1,0 +1,84 @@
+.navbar {
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar a {
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 0 20px;
+    border: 1px solid black;
+
+    background: black;
+    color: white;
+
+    transition: .3s;
+
+    border-radius: 20px;
+
+
+}
+
+.navbar a:hover {
+    background-color: white;
+    color: black;
+}
+
+.hero {
+    padding: 20px;
+    /* border: 2px solid red; */
+    text-align: center;
+    height: 80vh;
+    background: url(https://www.w3schools.com/w3images/architect.jpg) no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: black;
+    font-size: 50px;
+}
+
+.form, input {
+    width: 98%;
+    padding: 10px;
+    margin-bottom: 12px;
+
+}
+
+.msg {
+    width: fit-content;
+    background-color: white;
+    color: black;
+}
+
+.project {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1em;
+
+}
+
+.project img {
+    width: 100%;
+}
+
+.about {
+
+}
+
+.about .about_container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1em;
+
+}
+
+.about_container .card {
+
+}
+
+.card img {
+    width: 100%;
+}

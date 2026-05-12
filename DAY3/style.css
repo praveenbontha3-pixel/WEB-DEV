@@ -1,0 +1,30 @@
+h1 {
+    color: green;
+}
+
+.buchi {
+    border: 5px solid blueviolet;
+    padding: 20px;
+    width: 30%;
+
+    text-align: justify;
+
+    color: white;
+    background-color: black;
+
+    background-image: url(https://i.pinimg.com/1200x/70/6a/94/706a94b62285d3945f4bc2ef6ccac314.jpg);
+
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 10px;
+
+}
+
+table th {
+    background-color: lightblue;
+}

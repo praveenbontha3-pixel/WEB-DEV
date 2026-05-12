@@ -1,0 +1,90 @@
+.color_blue {
+    color: blue;
+}
+
+.color_red {
+    color: red;
+}
+
+.color_green {
+    color: green;
+}
+
+img {
+    width: 300px;
+}
+
+.guchi {
+    border-style: dashed;
+    border-width: 10px;
+    border-color: blue;
+
+    padding: 20px;
+    margin: 50px;
+
+    text-align: left;
+    text-align: right;
+    text-align: justify;
+
+    width: 70%;
+}
+
+img {
+    width: 500px;
+}
+
+
+.container {
+    position: relative;
+    width: fit-content;
+    height: 100vh;
+}
+
+.container img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    text-align: center;
+    color:white;
+}
+.text h1 {
+    font-size: 50px;
+    margin: 0;
+    letter-spacing: 5px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.text p {
+    font-size: 20px;
+    margin-top: 10px;
+    letter-spacing: 2px;
+    color: white;
+}
+
+.buchi {
+    border: 5px solid blue;
+    padding: 20px;
+
+    width: 40%;
+
+    text-align: justify;
+
+    
+}
+
+.divider {
+    width: 280px;
+    height: 1px;
+    background: rgba(255, 255,255, 255);
+    
+
+}
